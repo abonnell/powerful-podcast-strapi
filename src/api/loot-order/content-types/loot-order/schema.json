@@ -1,0 +1,24 @@
+{
+  "kind": "collectionType",
+  "collectionName": "loot_orders",
+  "info": {
+    "singularName": "loot-order",
+    "pluralName": "loot-orders",
+    "displayName": "Loot Order",
+    "description": "Saved loot priority order for one WoW item"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "itemId": {
+      "type": "integer",
+      "required": true,
+      "unique": true
+    },
+    "order": {
+      "type": "json"
+    }
+  }
+}
